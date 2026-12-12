@@ -1,0 +1,5 @@
+*.pdf
+*.o
+*.a
+gnl
+test_main.c
